@@ -82,3 +82,5 @@ playground/
 - You can ask for modifications multiple times
 - Each project is saved separately
 - Use "Switch project" to work on different projects
+
+Generates spring boot or react code base. Requires Anthropic API key
